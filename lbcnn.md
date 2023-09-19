@@ -1,3 +1,4 @@
+# lbcnn.LBC
 This is a class from which local binary convolutional layers inherit.
 
 [source](https://github.com/PedroAntonioFS/lbcnn/blob/dev/lbcnn.py)
