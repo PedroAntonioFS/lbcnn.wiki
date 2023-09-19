@@ -3,7 +3,7 @@ This is a class from which local binary convolutional sub-layers inherit.
 
 [source](https://github.com/PedroAntonioFS/lbcnn/blob/dev/lbcnn.py#L29-L54)
 
-Inherits From: [ABC]()
+Inherits From: [ABC](https://docs.python.org/3/library/abc.html?highlight=abc#abc.ABC)
 
 ~~~python
 lbcnn.LBCSubLayer()
